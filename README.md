@@ -1,2 +1,7 @@
 # Documentation-and-Write-ups
-A student's malware journey
+A student's Malware Journey
+
+This repo consists of PDFs and documentation on Basic Malware Analysis, many of these write ups are using malware found in Practice Malware Analysis written by Michael Sikorski and Andrew Honig. 
+However as my skills develop full in depth analysis on current exploits and attacks may also be written as well!
+
+Not professional by any means
