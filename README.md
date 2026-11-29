@@ -5,3 +5,8 @@ This repo consists of PDFs and documentation on Basic Malware Analysis, many of 
 However as my skills develop full in depth analysis on current exploits and attacks may also be written as well!
 
 Not professional by any means
+
+Malware Analysis and side projects are found in the tags tab!
+
+
+Eventually I will fix this mess of a page
