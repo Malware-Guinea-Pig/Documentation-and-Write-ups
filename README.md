@@ -8,6 +8,7 @@ Not professional by any means
 
 Malware Analysis is in the release tab!
 Project stuff will posted directly on the main branch.
+It will be eventually moved to the projects tab once i figure that out.
 
 
 Eventually I will fix this mess of a page
