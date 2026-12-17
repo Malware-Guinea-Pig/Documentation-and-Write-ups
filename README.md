@@ -6,7 +6,8 @@ However as my skills develop full in depth analysis on current exploits and atta
 
 Not professional by any means
 
-Malware Analysis and side projects are found in the tags tab!
+Malware Analysis is in the release tab!
+Project stuff will posted directly on the main branch.
 
 
 Eventually I will fix this mess of a page
