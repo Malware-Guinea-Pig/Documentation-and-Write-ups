@@ -1,8 +1,8 @@
-My final project for my computer science class
+My final project for my computer science class.
 Created with minor assistance from Artifical Intelligence for various bug fixes and guides on how to use imported libraries (ctypes, json (specifics), hashlib, os)
-AI also assisted with the error handling and adminstrative permissions
-Specific model used was Gemini (Hydrogen)
-Expect bugs and capatability issues as this is a very simple yet effective tool
+AI also assisted with the error handling and adminstrative permissions.
+Specific model used was Gemini (Hydrogen).
+Expect bugs and capatability issues as this is a very simple yet effective tool.
 
 ONLY WORKS ON WINDOWS
 
