@@ -1,4 +1,3 @@
-homeBrew
 homeBrew is a PE inspector which is capable of gathering general information about PE programs such as DLLs, exe, sys files without executing them. Placing all of the information collect into a formatted JSON file which can then be fed into AI systems for malware analysis purposes. Currently its unfinished and requires some changes such as full implementation of strings.
 
 In its current state its CPU heavy like the SHA256 program which has a few performance issues. I will look into solutions to have the program use the GPU than the CPU.
