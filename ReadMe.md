@@ -4,10 +4,12 @@ In its current state its CPU heavy like the SHA256 program which has a few perfo
 
 Built with the assistance of AI ( Gemini Helium )
 
+Read the Manual for more information
+
 SHA256 Integrity Checker
 My final project for my computer science class.
 Created with minor assistance from Artificial Intelligence for various bug fixes and guides on how to use imported libraries (ctypes, json (specifics), hashlib, os)
-AI also assisted with the error handling and administrative permissions.
+AI also assisted with the error handling and administrative permissions. I was also given permission to use AI for the development of this project.
 Specific model used was Gemini (Hydrogen).
 Expect bugs and capability issues as this is a very simple yet effective tool.
 
@@ -20,3 +22,4 @@ Musts:
 
 Final Notes:
 May update the baseline process to also use Thread Pool Executor because on larger directories it takes forever
+Additionally you may get Windows Defender to trigger while using this program (Fair Warning)
