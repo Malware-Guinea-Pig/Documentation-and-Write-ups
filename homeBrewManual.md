@@ -1,4 +1,4 @@
-homeBrew is executed using the terminal and python. Pass in the filepath of the directory or file you wish to be analyzed
+homeBrew is executed using the terminal and python. Pass in the filepath or directory that you wish to be analyzed
 Then use the built in flags to customize the scanning process. (--help and -h are also an option)
 --json (Default: false) Output is place into a JSON
 --out (Default: None) outputs as a JSONL record to OUT and creates a parent directory if needed
